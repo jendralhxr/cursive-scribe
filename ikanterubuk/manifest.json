@@ -1,0 +1,933 @@
+{
+  "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/manifest?iiifVersion=3",
+  "type" : "Manifest",
+  "label" : {
+    "none" : [ "Syair Ikan Terubuk." ]
+  },
+  "metadata" : [ {
+    "label" : {
+      "none" : [ "Title" ]
+    },
+    "value" : {
+      "none" : [ "Syair Ikan Terubuk." ]
+    }
+  }, {
+    "label" : {
+      "none" : [ "Author/Creator" ]
+    },
+    "value" : {
+      "none" : [ "Maier, Henk." ]
+    }
+  }, {
+    "label" : {
+      "none" : [ "Shelfmark" ]
+    },
+    "value" : {
+      "none" : [ "Or. 2276 e" ]
+    }
+  }, {
+    "label" : {
+      "none" : [ "Publisher" ]
+    },
+    "value" : {
+      "none" : [ "Leiden : Leiden University Libraries" ]
+    }
+  }, {
+    "label" : {
+      "none" : [ "Date" ]
+    },
+    "value" : {
+      "none" : [ "Date of digitisation: 2018" ]
+    }
+  }, {
+    "label" : {
+      "none" : [ "Form" ]
+    },
+    "value" : {
+      "none" : [ "24 scans" ]
+    }
+  }, {
+    "label" : {
+      "none" : [ "Language" ]
+    },
+    "value" : {
+      "none" : [ "may" ]
+    }
+  }, {
+    "label" : {
+      "none" : [ "Original version note" ]
+    },
+    "value" : {
+      "none" : [ "Syair Ikan Terubuk; Palembang : Gramberg, 1876; 37 pages; Or. 2276 e" ]
+    }
+  }, {
+    "label" : {
+      "none" : [ "Subjects" ]
+    },
+    "value" : {
+      "none" : [ "Digital images" ]
+    }
+  }, {
+    "label" : {
+      "none" : [ "Rights" ]
+    },
+    "value" : {
+      "none" : [ "Full access." ]
+    }
+  }, {
+    "label" : {
+      "none" : [ "Rights" ]
+    },
+    "value" : {
+      "none" : [ "<a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">The rights status of this resource is public domain</a>" ]
+    }
+  }, {
+    "label" : {
+      "none" : [ "Permalink" ]
+    },
+    "value" : {
+      "none" : [ "https://hdl.handle.net/1887.1/item:1953041" ]
+    }
+  } ],
+  "thumbnail" : [ {
+    "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/12505639210002711",
+    "type" : "Image"
+  } ],
+  "viewingDirection" : "left-to-right",
+  "behavior" : [ "individuals" ],
+  "rights" : "https://creativecommons.org/publicdomain/mark/1.0/",
+  "provider" : [ {
+    "id" : "https://catalogue.leidenuniv.nl/delivery/31UKB_LEU/12505639210002711/provider",
+    "type" : "Agent",
+    "label" : {
+      "none" : [ "Leiden University" ]
+    },
+    "logo" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/infra/branding/logo/logo-main.png?institutionCode=31UKB_LEU",
+      "type" : "Image",
+      "service" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/infra/branding/logo/logo-main.png?institutionCode=31UKB_LEU",
+        "type" : "ImageService2",
+        "profile" : "http://iiif.io/api/image/2/level2.json"
+      } ]
+    } ]
+  } ],
+  "items" : [ {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708350002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "01 - band1" ]
+    },
+    "width" : 2845,
+    "height" : 3477,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708350002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708350002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wMS5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiMjg0NSIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wMS5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiMjg0NSIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3477,
+          "width" : 2845
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708350002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708350002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708340002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "02 - band2" ]
+    },
+    "width" : 2845,
+    "height" : 3476,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708340002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708340002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wMi5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiMjg0NSIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wMi5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiMjg0NSIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3476,
+          "width" : 2845
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708340002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708340002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708330002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "03 - opening01" ]
+    },
+    "width" : 5506,
+    "height" : 3476,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708330002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708330002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wMy5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wMy5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3476,
+          "width" : 5506
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708330002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708330002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708320002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "04 - opening02" ]
+    },
+    "width" : 5506,
+    "height" : 3476,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708320002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708320002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wNC5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wNC5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3476,
+          "width" : 5506
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708320002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708320002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708310002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "05 - p001-002" ]
+    },
+    "width" : 5506,
+    "height" : 3476,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708310002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708310002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wNS5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wNS5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3476,
+          "width" : 5506
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708310002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708310002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708300002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "06 - p003-004" ]
+    },
+    "width" : 5506,
+    "height" : 3476,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708300002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708300002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wNi5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wNi5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3476,
+          "width" : 5506
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708300002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708300002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708290002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "07 - p005-006" ]
+    },
+    "width" : 5506,
+    "height" : 3476,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708290002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708290002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wNy5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wNy5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3476,
+          "width" : 5506
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708290002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708290002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708280002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "08 - p007-008" ]
+    },
+    "width" : 5506,
+    "height" : 3476,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708280002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708280002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wOC5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wOC5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3476,
+          "width" : 5506
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708280002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708280002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708270002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "09 - p009-010" ]
+    },
+    "width" : 5506,
+    "height" : 3476,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708270002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708270002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wOS5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8wOS5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3476,
+          "width" : 5506
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708270002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708270002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708260002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "10 - p011-012" ]
+    },
+    "width" : 5506,
+    "height" : 3476,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708260002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708260002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xMC5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xMC5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3476,
+          "width" : 5506
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708260002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708260002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708250002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "11 - p013-014" ]
+    },
+    "width" : 5506,
+    "height" : 3477,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708250002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708250002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xMS5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xMS5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3477,
+          "width" : 5506
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708250002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708250002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708240002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "12 - p015-016" ]
+    },
+    "width" : 5506,
+    "height" : 3477,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708240002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708240002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xMi5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xMi5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUwNiIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3477,
+          "width" : 5506
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708240002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708240002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708230002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "13 - p017-018" ]
+    },
+    "width" : 5537,
+    "height" : 3477,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708230002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708230002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xMy5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNyIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xMy5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNyIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3477,
+          "width" : 5537
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708230002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708230002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708220002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "14 - p019-020" ]
+    },
+    "width" : 5537,
+    "height" : 3477,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708220002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708220002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xNC5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNyIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xNC5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNyIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3477,
+          "width" : 5537
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708220002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708220002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708210002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "15 - p021-022" ]
+    },
+    "width" : 5537,
+    "height" : 3477,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708210002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708210002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xNS5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNyIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xNS5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNyIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3477,
+          "width" : 5537
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708210002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708210002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708200002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "16 - p023-024" ]
+    },
+    "width" : 5537,
+    "height" : 3477,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708200002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708200002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xNi5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNyIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xNi5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNyIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3477,
+          "width" : 5537
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708200002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708200002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708190002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "17 - p025-026" ]
+    },
+    "width" : 5537,
+    "height" : 3477,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708190002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708190002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xNy5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNyIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xNy5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNyIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3477,
+          "width" : 5537
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708190002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708190002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708180002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "18 - p027-028" ]
+    },
+    "width" : 5537,
+    "height" : 3477,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708180002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708180002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xOC5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNyIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xOC5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNyIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3477,
+          "width" : 5537
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708180002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708180002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708170002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "19 - p029-030" ]
+    },
+    "width" : 5537,
+    "height" : 3477,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708170002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708170002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xOS5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNyIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8xOS5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNyIsImhlaWdodCI6IjM0NzciLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3477,
+          "width" : 5537
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708170002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708170002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708160002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "20 - p031-032" ]
+    },
+    "width" : 5536,
+    "height" : 3476,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708160002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708160002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8yMC5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8yMC5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3476,
+          "width" : 5536
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708160002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708160002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708150002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "21 - p033-034" ]
+    },
+    "width" : 5536,
+    "height" : 3476,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708150002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708150002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8yMS5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8yMS5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3476,
+          "width" : 5536
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708150002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708150002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708140002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "22 - p035-036" ]
+    },
+    "width" : 5536,
+    "height" : 3476,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708140002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708140002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8yMi5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8yMi5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3476,
+          "width" : 5536
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708140002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708140002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708130002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "23 - opening03 (incl. p037)" ]
+    },
+    "width" : 5536,
+    "height" : 3476,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708130002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708130002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8yMy5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8yMy5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNiIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3476,
+          "width" : 5536
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708130002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708130002711",
+      "type" : "Image"
+    } ]
+  }, {
+    "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708120002711?iiifVersion=3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "24 - opening04" ]
+    },
+    "width" : 5537,
+    "height" : 3476,
+    "items" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708120002711?iiifVersion=3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/annopage/13505708120002711?iiifVersion=3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8yNC5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNyIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+          "type" : "Image",
+          "format" : "image/jp2",
+          "service" : [ {
+            "id" : "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRjAvQzYvQkIvNkYvNEEvRjUvMkQvMjgvQzgvQTkvQkIvNDYvRUMvNkQvNzQvNjAvMTg4N18xX2l0ZW1fMTk1MzA0MV8yNC5qcDIiLCJyZXBfaWQiOiIxMjUwNTYzOTIxMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNTUzNyIsImhlaWdodCI6IjM0NzYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D",
+            "type" : "ImageService2",
+            "profile" : "http://iiif.io/api/image/2/level2.json"
+          } ],
+          "height" : 3476,
+          "width" : 5537
+        },
+        "target" : "https://catalogue.leidenuniv.nl/view/iiif/presentation/31UKB_LEU/12505639210002711/canvas/13505708120002711?iiifVersion=3"
+      } ]
+    } ],
+    "thumbnail" : [ {
+      "id" : "https://catalogue.leidenuniv.nl/view/delivery/thumbnail/31UKB_LEU/13505708120002711",
+      "type" : "Image"
+    } ]
+  } ],
+  "@context" : "http://iiif.io/api/presentation/3/context.json"
+}

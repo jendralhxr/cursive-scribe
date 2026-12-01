@@ -1,4 +1,4 @@
-# USAGE: python -u spacehist.py <image-of-page>
+# USAGE: python -u page2line.py <image-of-page>
 
 import os
 import cv2 as cv
